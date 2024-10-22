@@ -3,8 +3,9 @@
 ## Alternative method for lagged correlation calculation
 
 1. Plain old `ccf` 
-  - [`funtimes/ccf_boot`](https://stackoverflow.com/questions/78140961/custom-ccf-function-using-tidymodels-or-correlation-r-package)
-  - Requires stationary - Augmented Dickey-Fuller test
+  - [`funtimes/ccf_boot`](https://rdrr.io/cran/funtimes/src/R/ccf_boot.R)
+    - calculates Spearman and Pearson at the same time with sieve bootstrapping
+  - Requires stationary - Augmented Dickey-Fuller test (also automatically done by `ccf_boot`?
 2. Fit a VAR model by minimizing BIC, and then look at the impulse-response function
 3. [Visibility graph algorithm](https://pmc.ncbi.nlm.nih.gov/articles/PMC8925311/)
 4. Detrended fluctuation analysis
