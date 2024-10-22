@@ -12,3 +12,4 @@
 ## Causal Inference on Time Series
 
 1. [A review from Nature](https://www.nature.com/articles/s43017-023-00431-y#Sec2) (it's for environmental science but the main idea is good)
+2. [A very good arxiv preprint (not sure if it's published or not)](https://arxiv.org/pdf/[2102.05829](https://arxiv.org/pdf/2102.05829))
